@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:background="#e0e0eb"
+    android:gravity="center_vertical"
+    android:layout_margin="8dp">
+
+    <!-- Book Image -->
+    <ImageView
+        android:id="@+id/bookImage"
+        android:layout_width="80dp"
+        android:layout_height="120dp"
+        android:src="@drawable/book"
+        android:scaleType="center"
+        android:layout_marginEnd="8dp" />
+
+    <!-- Text and Button Section -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/bookTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="মোবাইল অ্যাপে ক্যারিয়ার"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#000000" />
+
+        <TextView
+            android:id="@+id/bookAuthor"
+            android:layout_width="145dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="জুনায়েদ প্রকৌশল"
+            android:textColor="#666666"
+            android:textSize="16sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonGetbook"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:text="GET THE BOOK"
+            android:backgroundTint="#ffaa80"
+            android:textColor="#000000"
+
+            />
+
+    </LinearLayout>
+
+</LinearLayout>

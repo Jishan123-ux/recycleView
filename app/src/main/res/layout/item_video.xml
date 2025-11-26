@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_margin="10dp"
+    >
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="2dp"
+        >
+
+
+    <LinearLayout
+        android:id="@+id/videoLayout"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:orientation="vertical"
+        android:padding="5dp"
+        android:background="@drawable/bottom_shade"
+        >
+        <TextView
+            android:id="@+id/videoText"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:text="Amro porne jaha cay......."
+            android:layout_marginBottom="5dp"
+            />
+        <ImageView
+            android:id="@+id/videoImage"
+            android:layout_width="match_parent"
+            android:layout_height="190dp"
+            android:src="@drawable/fiery_running"
+            android:scaleType="centerCrop"
+            />
+
+    </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>
